@@ -8,6 +8,7 @@ public class CollageAdmissionApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(CollageAdmissionApplication.class, args);
+
 	}
 
 }
